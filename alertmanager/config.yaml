@@ -1,0 +1,11 @@
+global:
+  resolve_timeout: 5m
+
+route:
+  receiver: 'discord-notifications'
+
+receivers:
+  - name: 'discord-notifications'
+    webhook_configs:
+      - url: 'https://discord.com/api/webhooks/1378020546087806949/byCi_zUP1eR6W-Z3oW8VXudH-equuJEodLCU7dbs4606_faqBVj14e0uP2lSc_spMA'
+        send_resolved: true
